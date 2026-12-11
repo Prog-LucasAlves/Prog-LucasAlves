@@ -4,7 +4,7 @@
 
 # Oi, meu nome é Lucas Alves 👋
 
-**Data Analyst & Data Engineering Enthusiast | SQL • Python • Power BI • ETL/ELT**
+**Data Analyst & Data Engineering Enthusiast | SQL • Python • Flask • ETL/ELT**
 
 🎓 Formado em **Ciências de Dados**  
 📜 Certificações & Cursos — [Acessar Certificados](https://github.com/Prog-LucasAlves/CV/tree/main/image)  
@@ -20,11 +20,11 @@
 
 ## 👨‍💻 Sobre Mim
 
-Profissional com formação em **Ciências de Dados**, focado na construção de pipelines de dados escaláveis, automação de processos ETL/ELT, qualidade de dados e análise exploratória para geração de insights de negócio.
+Profissional com formação em **Ciências de Dados**, utilizando este espaço como laboratório prático para documentar minha evolução, consolidar fundamentos e construir projetos reais ponta a ponta em **análise e engenharia de dados**.
 
-* 🔭 **Foco atual:** Engenharia de Dados, arquitetura Lakehouse, orquestração de pipelines e APIs para dados.
-* 🛠️ **Dia a dia:** Extração, tratamento, modelagem e visualização de dados ponta a ponta.
-* 🎯 **Objetivo:** Transformar dados brutos em ativos confiáveis e estratégicos.
+* 🔭 **Foco atual:** Desenvolvimento de dashboards web com Flask, organização de dados em camadas (Bronze, Prata e Gold) e deploy em nuvem.
+* 🛠️ **Dia a dia:** Coleta, limpeza, padronização, análise exploratória e visualização de dados.
+* 🎯 **Objetivo:** Transformar dados brutos em informações claras, confiáveis e acessíveis.
 
 ---
 
@@ -32,52 +32,34 @@ Profissional com formação em **Ciências de Dados**, focado na construção de
 
 ### 🚀 Stack Principal (Foco Atual)
 
-[![Foco Atual](https://skillicons.dev/icons?i=python,postgres,docker,fastapi,github)](https://skillicons.dev)
+[![Foco Atual](https://skillicons.dev/icons?i=python,postgres,docker,flask,github)](https://skillicons.dev)
 
 ### 🛠️ Tecnologias & Ferramentas
 
 [![Habilidades 1](https://skillicons.dev/icons?i=python,postgres,mysql,mongodb,docker)](https://skillicons.dev)  
-[![Habilidades 2](https://skillicons.dev/icons?i=fastapi,flask,git,github,vscode,md)](https://skillicons.dev)
+[![Habilidades 2](https://skillicons.dev/icons?i=flask,fastapi,git,github,vscode,md)](https://skillicons.dev)
 
 </div>
 
 ---
 
-## 📂 Portfólio de Projetos
+## 🗂️ Como organizo meus repositórios
 
-Os repositórios estão organizados por prefixo de acordo com o foco técnico de cada solução:
+Cada projeto tem seu próprio repositório seguindo um padrão simples de prefixos para facilitar a navegação:
 
-* **ENG** — Engenharia de Dados, pipelines, orquestração, armazenamento e arquitetura.
-* **AED** — Análise Exploratória de Dados, transformação analítica e qualidade de dados.
-* **PUB** — Projetos aplicados, coleta de dados e estudos gerais.
+* **`bi-`** — Dashboards, visualizações e análises exploratórias.
+* **`etl-`** — Pipelines de extração, transformação e carga (camadas Bronze, Prata e Gold).
+* **`sql-`** — Consultas analíticas, modelagem e bancos de dados relacionais.
+* **`py-`** — Scripts em Python, automações e consumo de APIs.
+* **`lab-`** — Testes, estudos guiados e provas de conceito.
 
-### ⚙️ Engenharia de Dados (`ENG`)
+---
 
-| Projeto | Descrição / Foco Técnico | Acesso |
+## 🚀 Projetos em Construção
+
+| Projeto | O que estou construindo / aprendendo | Repositório |
 | :--- | :--- | :---: |
-| **ENG_Lakehouse_Pipeline** | Arquitetura e pipeline completo no modelo Lakehouse | [Ver Código](https://github.com/Prog-LucasAlves/ENG_Lakehouse_Pipeline) |
-| **ENG_FinOpsETL** | Pipeline ETL voltado para análise e controle de custos (FinOps) | [Ver Código](https://github.com/Prog-LucasAlves/ENG_FinOpsETL) |
-| **ENG-AirFlow** | Orquestração e agendamento de fluxos de dados com Apache Airflow | [Ver Código](https://github.com/Prog-LucasAlves/ENG-AirFlow) |
-| **ENG_MinIO** | Armazenamento de objetos compatível com S3 para Data Lakes | [Ver Código](https://github.com/Prog-LucasAlves/ENG_MinIO) |
-| **ENG_Fastapi** | Desenvolvimento de APIs de alta performance com FastAPI | [Ver Código](https://github.com/Prog-LucasAlves/ENG_Fastapi) |
-| **ENG_Rates-API** | Integração e consumo de API de taxas/cotações | [Ver Código](https://github.com/Prog-LucasAlves/ENG_Rates-API) |
-
-### 📊 Análise & Qualidade de Dados (`AED`)
-
-| Projeto | Descrição / Foco Técnico | Acesso |
-| :--- | :--- | :---: |
-| **AED_DBT** | Transformação e modelagem de dados utilizando dbt (Data Build Tool) | [Ver Código](https://github.com/Prog-LucasAlves/AED_DBT) |
-| **AED_Data_Quality** | Validação, testes e garantia de qualidade em pipelines de dados | [Ver Código](https://github.com/Prog-LucasAlves/AED_Data_Quality) |
-| **AED_Consumidor_Gov_Br** | Análise exploratória sobre dados públicos do Consumidor.gov.br | [Ver Código](https://github.com/Prog-LucasAlves/AED_Consumidor_Gov_Br) |
-| **AED_Dados_Seguranca_Publica** | Estudo analítico e indicadores de Segurança Pública | [Ver Código](https://github.com/Prog-LucasAlves/AED_Dados_Seguranca_Publica) |
-
-### 🧪 Projetos Aplicados & Coleta (`PUB`)
-
-| Projeto | Descrição / Foco Técnico | Acesso |
-| :--- | :--- | :---: |
-| **PUB_Estrutura_Projeto_ETL** | Template e boas práticas de estruturação para projetos ETL | [Ver Código](https://github.com/Prog-LucasAlves/PUB_Estrutura_Projeto_ETL) |
-| **PUB_Dados_Financeiros_B3** | Coleta e processamento de dados do mercado financeiro (B3) | [Ver Código](https://github.com/Prog-LucasAlves/PUB_Dados_Financeiros_B3) |
-| **PUB_Dados_SmartPhone_ML** | Extração e análise de dados de smartphones (Mercado Livre) | [Ver Código](https://github.com/Prog-LucasAlves/PUB_Dados_SmartPhone_ML) |
+| **bi-isp-rj-seguranca** | Dashboard interativo em **Flask** com dados públicos do **ISP-RJ**, gerenciado com **uv**, estruturado em camadas **Bronze, Prata e Gold** e deploy no **Render** | [Ver Projeto](https://github.com/Prog-LucasAlves/bi-isp-rj-seguranca) |
 
 ---
 
