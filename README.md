@@ -59,7 +59,7 @@ Cada projeto tem seu próprio repositório seguindo um padrão simples de prefix
 
 | Projeto | Descrição | Links |
 | :--- | :--- | :--- |
-| **bi-isp-rj-seguranca** | Dashboard interativo em **Flask** com dados públicos do **ISP-RJ**, gerenciado com **uv**, estruturado em camadas **Bronze, Prata e Gold** e deploy no **Render**. | [Repositório](https://github.com/Prog-LucasAlves/bi-isp-rj-seguranca) • [Demo ao vivo](bi-isp-rj-seguranca.onrender.com) |
+| **bi-isp-rj-seguranca** | Dashboard interativo em **Flask** com dados públicos do **ISP-RJ**, gerenciado com **uv**, estruturado em camadas **Bronze, Prata e Gold** e deploy no **Render**. | [Repositório](https://github.com/Prog-LucasAlves/bi-isp-rj-seguranca) · [Demo ao vivo](https://bi-isp-rj-seguranca.onrender.com) |
 | **sql-olist-dbt-duckdb** | Pipeline *end-to-end* de **Analytics Engineering** com **SQL**, **dbt Core** e **DuckDB** sobre o dataset da **Olist** (camadas Staging, Intermediate com RFM/SLA e Marts em Star Schema) + Dashboard Executivo em **Streamlit** e **Plotly**. | [Repositório](https://github.com/Prog-LucasAlves/sql-olist-dbt-duckdb) |
 
 ### 🚀 Projetos em Construção
